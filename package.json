@@ -1,0 +1,25 @@
+{
+  "name": "pathlab-studio",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/algorithms.test.js src/currency.test.js src/presentation.test.js src/simulationEvents.test.js src/routing.test.js",
+    "check:ui": "node scripts/check-ui.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "vite": "5.4.21",
+    "@vitejs/plugin-react": "4.3.4",
+    "tailwindcss": "3.4.17",
+    "postcss": "8.4.49",
+    "autoprefixer": "10.4.20"
+  }
+}
